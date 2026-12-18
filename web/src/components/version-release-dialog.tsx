@@ -96,7 +96,7 @@ export function VersionReleaseDialog({ className }: { className?: string }) {
             ))}
           </div>
           <Button variant="outline" size="sm" asChild>
-            <a href="https://github.com/your-username/sh-image" target="_blank" rel="noreferrer">
+            <a href="https://github.com/Fun-lovingMrZhang/sh-image" target="_blank" rel="noreferrer">
               前往 GitHub 更新
             </a>
           </Button>

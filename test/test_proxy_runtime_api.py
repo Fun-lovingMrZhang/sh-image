@@ -9,9 +9,10 @@ from fastapi.testclient import TestClient
 
 import api.system as system_module
 from services.config import DEFAULT_PROXY_RUNTIME
+from test.utils import load_auth_key
 
 
-AUTH_HEADERS = {"Authorization": "Bearer chatgpt2api"}
+AUTH_HEADERS = {"Authorization": f"Bearer {load_auth_key()}"}
 
 
 class FakeStorage:
@@ -69,7 +70,6 @@ class FakeAccountService:
             "total": 1,
             "cumulative_total": 1,
             "active": 1,
-            "unlimited_quota_count": 0,
             "total_quota": 1,
             "limited": 0,
             "abnormal": 0,

@@ -293,7 +293,7 @@ export function UserKeysCard() {
                         </Badge>
                         {item.expires_at ? (
                           isExpired(item.expires_at) ? (
-                            <Badge variant="destructive" className="rounded-md">已过期</Badge>
+                            <Badge variant="danger" className="rounded-md">已过期</Badge>
                           ) : (
                             <Badge variant="outline" className="rounded-md border-amber-200 bg-amber-50 text-amber-700">
                               <Clock className="mr-1 size-3" />

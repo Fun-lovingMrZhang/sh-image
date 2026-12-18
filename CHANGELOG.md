@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## 1.8.0 - 2026-12-18
+
++ [同步] 完整同步上游 chatgpt2api v1.8.0：补全 v1.6.0 遗漏变更，合入 v1.7.0（保留注册机）与 v1.8.0 全部改动。
++ [新增] 新增默认上游模型名称（`default_upstream_model_name`）与默认思考强度（`default_thinking_effort`）配置，支持模型名 `-standard` / `-extended` / `-max` 后缀覆盖。
++ [新增] `/v1/models` 汇总各账号类型官方模型，文本请求按模型权限选择账号。
++ [新增] 新增「没出图也移除本地对话」（`image_remove_conversation_always`）配置；过滤隐藏/内部工具消息，避免搜索指令和推理内容泄漏。
++ [新增] 图片 SSE 流增加硬超时上限（复用 `image_poll_timeout_secs`）；数据库存储改为增量同步。
++ [优化] 完善上游 v1.6.0 的 sub2api 导入修复、Pro 额度调整、清理逻辑等改动。
++ [保留] 用户密钥配额与过期时间、后台看门狗、注册机（Outlook 邮箱池 / WARP / FlareSolverr）、PPT/PSD 生成、`/v1/search`、图片标签、备份、第三方应用、HTTP/1.1 强制、反向代理兼容等定制功能。
++ [修复] 修正前端版本检查与 GitHub 链接为 Fun-lovingMrZhang/sh-image。
+
 ## 1.6.0.3 - 2026-09-09
 
 + [修复] 修复图片任务提交后因 Cloudflare 524 超时导致首次轮询失败时，前端一直卡在 "等待当前对话中的前序任务完成" 的问题。

@@ -35,6 +35,11 @@ class FakeSession:
         self.closed = True
 
 
+class FakeProxyProfile:
+    def __init__(self, clearance_enabled: bool = True):
+        self.clearance_enabled = clearance_enabled
+
+
 class FakeProxySettings:
     def __init__(self, bundle=None):
         self.bundle = bundle
@@ -42,6 +47,9 @@ class FakeProxySettings:
         self.session_kwargs_calls = []
         self.build_headers_calls = []
         self.refresh_calls = []
+
+    def get_profile(self, proxy="", upstream=True, **kwargs):
+        return FakeProxyProfile(clearance_enabled=True)
 
     def build_session_kwargs(self, **kwargs):
         self.session_kwargs_calls.append(kwargs)

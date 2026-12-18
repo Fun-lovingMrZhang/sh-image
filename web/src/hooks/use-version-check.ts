@@ -7,9 +7,9 @@ import webConfig from "@/constants/common-env";
 import { parseChangelog, type ReleaseInfo } from "@/lib/release";
 
 const latestVersionUrl =
-  "https://raw.githubusercontent.com/your-username/sh-image/main/VERSION";
+  "https://raw.githubusercontent.com/Fun-lovingMrZhang/sh-image/main/VERSION";
 const latestChangelogUrl =
-  "https://raw.githubusercontent.com/your-username/sh-image/main/CHANGELOG.md";
+  "https://raw.githubusercontent.com/Fun-lovingMrZhang/sh-image/main/CHANGELOG.md";
 
 function readLocalReleases(): ReleaseInfo[] {
   return JSON.parse(process.env.NEXT_PUBLIC_APP_RELEASES || "[]");
